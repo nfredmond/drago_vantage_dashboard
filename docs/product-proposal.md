@@ -1,7 +1,6 @@
 # Drago Hub Product Proposal
 
-Draft for discussion, December 9, 2026
-Prepared by Nathaniel Redmond (Associate Planner) and Kimberly (QA/QC and Risk)
+Draft for discussion, December 9, 2026. Prepared by Nathaniel Redmond (Associate Planner) and Kimberly (QA/QC and Risk).
 
 ## Summary
 
@@ -17,7 +16,7 @@ Project setup and tracking at Drago Vantage are spread across too many places to
 
 - Project information lives in Airtable, spreadsheets, contract PDFs, and people's inboxes. The same facts (client, fee, dates, PM, staff) get typed into several forms.
 - About 14 of our 28 projects in Airtable are missing assignments, owners, or dates. Any dashboard built on that data will be wrong in ways that are hard to spot.
-- Kimberly's project setup process started as 16 separate spreadsheets. She has simplified it into a 6 to 7 page HTML prototype, but it still is not connected to the project records.
+- Kimberly's project setup process started as 16 separate spreadsheets. She has simplified it into a 6 to 7 page HTML prototype, but it is not yet connected to the project records.
 - Contract terms such as billing frequency, escalation, and milestone dates are read once at kickoff and then looked up again by hand whenever an invoice or a client request comes up.
 - When a client asks for extra work, a PM has to reread the contract to decide whether it is in scope. If it is not, the addendum gets written from scratch.
 - Scope language varies by author. Phrases like "as needed" and "attend all meetings" leave the firm exposed to unpaid work.
@@ -60,7 +59,7 @@ Features should map to the things a PM already does every week. This is how we p
 
 ### 1. Project intake and contract drop-in
 
-Every project starts here. A PM drags a contract PDF or Word file (and any fee spreadsheet) onto the page. Claude reads the documents and fills in a project record: client, contract number, contract type, dates, fee, rates, key staff, deliverables, and milestones. The PM reviews each field, sees the page in the contract it came from, and corrects anything wrong before saving. Nothing goes into the record without a person confirming it.
+Every project starts here. A PM drags a contract PDF or Word file (and any fee spreadsheet) onto the page. Claude reads the documents and fills in a project record with the client, contract number, contract type, dates, fee, rates, key staff, deliverables, and milestones. The PM reviews each field, sees the page in the contract it came from, and corrects anything wrong before saving. Nothing goes into the record without a person confirming it.
 
 Files are uploaded directly. We are not planning live links to SharePoint or Excel, because those links break when files move and make it hard to know which version was used.
 
@@ -89,7 +88,7 @@ The app keeps the key terms of every contract in a form people can search and us
 - Milestone and deliverable schedule
 - Notice, change order, and termination clauses
 
-A PM can ask a plain question such as "Is a second public workshop out of scope for this contract?" The app checks the request against the scope of work, quotes the relevant language, and gives an answer of in scope, out of scope, or unclear. For out-of-scope work, it drafts a one-page addendum with the added tasks, hours by staff category, fee, and schedule. The PM reviews and edits it before anything goes to the client.
+A PM can ask a plain question such as "Is a second public workshop out of scope for this contract?" The app checks the request against the scope of work, quotes the relevant language, and answers in scope, out of scope, or unclear. For out-of-scope work, it drafts a one-page addendum with the added tasks, hours by staff category, fee, and schedule. The PM reviews and edits it before anything goes to the client.
 
 ### 5. Scope language standards
 
@@ -145,7 +144,7 @@ The proposed stack is small, standard, and cheap to run.
 
 | Piece | Choice | Monthly cost |
 | --- | --- | --- |
-| Hosting | Vercel Pro | $20 (one deploying seat, with $20 of usage credit; read-only viewer seats are free; each added deploying seat is $20) |
+| Hosting | Vercel Pro | $20 (one deploying seat with $20 of usage credit; read-only viewer seats are free; each added deploying seat is $20) |
 | Database, sign-in, and file storage | Supabase Pro | $25 (8 GB database, 100 GB file storage) |
 | Domain | Subdomain of dragovantage.com, such as hub.dragovantage.com | $0 (domain already owned) |
 | AI | Claude API in the backend | Usage based, to be estimated |
@@ -177,7 +176,7 @@ Contracts contain client information, rates, and fee details. Before any real co
 | Airtable dashboards | Kimberly is building these in Claude through the Airtable connector, with artifacts as the interim output. |
 | Project setup prototype | Kimberly's 6 to 7 page HTML prototype covers scope, fee, risk, quality, and safety plans. It was built from her PMP knowledge and simplified from a 16-spreadsheet version. |
 | Planning platform | Nathaniel's platform, built over about a year and not updated in 1 to 2 months. Kimberly will get a login once access is fixed. |
-| Repository | Created December 9, 2026. Empty except for this proposal. |
+| Repository | Created December 9, 2026. Holds this proposal only. |
 | Staff time | 30-minute weekly sessions through the holidays, stepping up in January pending Sabrina's approval. |
 
 ## Phased roadmap
@@ -186,14 +185,13 @@ Each phase delivers something PMs can use on its own. Durations are rough and de
 
 | Phase | Focus | What PMs get | Done when |
 | --- | --- | --- | --- |
-| 0. Data cleanup (December to January) | Fix the Airtable gaps and agree on required fields | Complete project list with owners, staff, and dates | 28 of 28 projects have a PM, staff, start and end dates |
+| 0. Data cleanup (December to January) | Fix the Airtable gaps and agree on required fields | Complete project list with owners, staff, and dates | 28 of 28 projects have a PM, staff, and start and end dates |
 | 1. Project intake (Q1 2027) | Project records, contract upload, extraction with PM review, staff and assignments | One place to set up and look up a project | Every new project is set up in Drago Hub |
 | 2. Plans (Q1 to Q2 2027) | PMP, risk, quality, and safety plan drafts from the project record, with Word and PDF export | Draft plans in under an hour | Two pilot projects have all four plans produced in the app |
 | 3. Contract intelligence (Q2 2027) | Billing summary, escalation alerts, scope checks, one-page addendum, scope language checker | Fast answers on scope and billing | PMs use the scope check on live client requests |
 | 4. Dashboards (Q2 to Q3 2027) | Utilization, workload, revenue, backlog, and data quality, moved from Airtable to Drago Hub | Firm-wide view on one screen | Leadership uses Drago Hub dashboards instead of the Airtable versions |
-| 5. Later ideas | See the ideas list below | | |
 
-Kimberly's Airtable dashboards stay in use until Phase 4 replaces them.
+Kimberly's Airtable dashboards stay in use until Phase 4 replaces them. Ideas beyond Phase 4 are listed at the end.
 
 ## Needs Sabrina's approval
 
